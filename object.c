@@ -258,3 +258,6 @@ int object_read(const ObjectID *id, ObjectType *type_out, void **data_out, size_
  * object_write: builds header, computes SHA-256, deduplicates, atomic write
  * object_read: reads file, verifies integrity, parses header, returns data
  */
+
+/* object_read: reads object file, recomputes SHA-256 to verify integrity,
+ * parses type header, returns data payload to caller */
