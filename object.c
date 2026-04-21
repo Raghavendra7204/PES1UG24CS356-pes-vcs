@@ -253,3 +253,8 @@ int object_read(const ObjectID *id, ObjectType *type_out, void **data_out, size_
     free(buf);
     return 0;
 }
+
+/* Phase 1 - Implementation complete:
+ * object_write: builds header, computes SHA-256, deduplicates, atomic write
+ * object_read: reads file, verifies integrity, parses header, returns data
+ */
